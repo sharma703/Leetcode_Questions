@@ -564,6 +564,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0328-odd-even-linked-list](https://github.com/sharma703/Leetcode_Questions/tree/master/0328-odd-even-linked-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/sharma703/Leetcode_Questions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/sharma703/Leetcode_Questions/tree/master/0445-add-two-numbers-ii) |
+| [0707-design-linked-list](https://github.com/sharma703/Leetcode_Questions/tree/master/0707-design-linked-list) |
 | [0725-split-linked-list-in-parts](https://github.com/sharma703/Leetcode_Questions/tree/master/0725-split-linked-list-in-parts) |
 | [0817-linked-list-components](https://github.com/sharma703/Leetcode_Questions/tree/master/0817-linked-list-components) |
 | [0876-middle-of-the-linked-list](https://github.com/sharma703/Leetcode_Questions/tree/master/0876-middle-of-the-linked-list) |
@@ -593,6 +594,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/sharma703/Leetcode_Questions/tree/master/0303-range-sum-query-immutable) |
+| [0707-design-linked-list](https://github.com/sharma703/Leetcode_Questions/tree/master/0707-design-linked-list) |
 ## Bracket Sequences
 |  |
 | ------- |
