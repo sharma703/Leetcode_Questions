@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/sharma703/Leetcode_Questions/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/sharma703/Leetcode_Questions/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/sharma703/Leetcode_Questions/tree/master/0048-rotate-image) |
+| [0053-maximum-subarray](https://github.com/sharma703/Leetcode_Questions/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/sharma703/Leetcode_Questions/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/sharma703/Leetcode_Questions/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/sharma703/Leetcode_Questions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/sharma703/Leetcode_Questions/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/sharma703/Leetcode_Questions/tree/master/0022-generate-parentheses) |
+| [0053-maximum-subarray](https://github.com/sharma703/Leetcode_Questions/tree/master/0053-maximum-subarray) |
 | [0338-counting-bits](https://github.com/sharma703/Leetcode_Questions/tree/master/0338-counting-bits) |
 | [0410-split-array-largest-sum](https://github.com/sharma703/Leetcode_Questions/tree/master/0410-split-array-largest-sum) |
 | [0486-predict-the-winner](https://github.com/sharma703/Leetcode_Questions/tree/master/0486-predict-the-winner) |
@@ -305,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/sharma703/Leetcode_Questions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/sharma703/Leetcode_Questions/tree/master/0023-merge-k-sorted-lists) |
+| [0053-maximum-subarray](https://github.com/sharma703/Leetcode_Questions/tree/master/0053-maximum-subarray) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/sharma703/Leetcode_Questions/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/sharma703/Leetcode_Questions/tree/master/0148-sort-list) |
 | [0191-number-of-1-bits](https://github.com/sharma703/Leetcode_Questions/tree/master/0191-number-of-1-bits) |
